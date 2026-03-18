@@ -1,0 +1,24 @@
+module adalah file python(py) yang berisi definisi function, variables, dan  statement yang bisa digunakan oleh program lain
+bayangkan module seperti sebuah kotak peralatan yang berisi berbagai tools (function) yang bisa kita ambil dan gunakan kapan saja
+
+# Mengapa perlu module
+code reuse - tidak perlu menuliskan program yang sama
+organization - membagi code menjadi file file kecil yang mudah dikelola
+colaboration - tim bisa bekerja pada file yang berbeda
+maintenance - mudah mencari dan memperbaiki bug
+readability - code lebih mudah dibaca dan dipahami 
+
+# membuat modulu sendiri
+module sendiri adalah file python (.py) yang kita buat untuk menyimpan function, variables, dan code yang ingin kita gunakan diprogram lain.
+ini seperti membuat perpustakaan pribadi berisi tools tools yang sering kita pakai
+
+# menggunakan modules
+untuk menggunakan modules, kita bisa menggunakan kata kunci import diikuti dengan nama module (nama file tanpa.py)
+selanjutnya untuk menggunakan function atau variabel didalam modules itu, kita harus menyebutkan nama modulesnya terlebih dahulu
+
+# Pattern_name == "main"
+saat kita membuat kode didalam file.py, kadang kita ingin kode hanya dijalankan jika file tersebut dijalankan sebagai program utama, bukan saat di-import sebagai module
+untuk memberitahu bagaimana kode yang akan dijalankan sebagai program utama (main), maka kita perlu mengecek variabel bawaan python bernama __name__, jika nilainya string __main__, maka artinya file tersebut sedang dijalankan sebagai program utama 
+
+# Docstring
+# saat membuat
